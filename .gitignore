@@ -1,0 +1,22 @@
+## Senhas
+.env
+data/
+.claude/ 
+logs/ 
+venv/ 
+spark-warehouse/ 
+metastore_db/ 
+
+## Gerenciamento 
+/Gerenciamento_Projeto 
+CLAUDE.md
+
+### Logs
+claude/
+logs/ 
+venv/ 
+spark-warehouse/ 
+metastore_db/ 
+
+### Arquivos de sistema
+/data
